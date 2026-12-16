@@ -33,7 +33,7 @@ version = "0.1.24"
 dependencies = [
  "lru",
  "memory-budget",
- "rhusky 2.0.18",
+ "rhusky 2.0.19",
 ]
 
 [[package]]
@@ -246,9 +246,9 @@ checksum = "bd58f5095f1eaaee85441008005db48773976f5bb85bedd35d6cf3f04db8ec4b"
 
 [[package]]
 name = "rhusky"
-version = "2.0.18"
+version = "2.0.19"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cf0dff4d1cfafe574b7fb6e847466ea3409df9bdb2ef05bc6e6d24736b5191a9"
+checksum = "7ed4f57e759a66347f0eb00bfbe7c51004f1f131baff010e60f0af7f34e4b552"
 dependencies = [
  "async-fs-io",
  "tokio",
